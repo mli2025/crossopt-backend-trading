@@ -1,0 +1,25 @@
+# Go
+bin/
+*.exe
+*.test
+*.out
+coverage.txt
+*.prof
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build / Logs
+logs/
+*.log
+tmp/
+dist/
+
+# Deps lock not ignored (go.sum committed)
+vendor/
